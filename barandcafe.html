@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="preload" href="./assets/fonts/NevaC-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="preload" href="./assets/fonts/NevaC-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="shortcut icon" href="./assets/img/favicon.ico">
+		<title>barandcafe</title>
+		<link rel="modulepreload" crossorigin href="./js/common.min.js?v=1773929432519">
+		<script type="module" crossorigin="" src="./js/main.min.js?v=1773929432519"></script>
+		<script type="module" crossorigin="" src="./js/breakfastable.min.js?v=1773929432519"></script>
+		<link rel="stylesheet" crossorigin="" href="./css/main.min.css?v=1773929432519">
+		<link rel="stylesheet" crossorigin="" href="./css/breakfastable.min.css?v=1773929432519">
+		<link rel="stylesheet" crossorigin="" href="./css/barandcafe.min.css?v=1773929432519">
+	</head>
+	<body>
+		<div class="wrapper">
+			<header data-fls-header="" data-fls-header-scroll="" data-fls-header-scroll-show="" class="header">
+				<div class="header__container">
+					<div class="header__content">
+						<div class="header__logo-and-menu">
+							<a href="#" class="header__logo">
+								<picture>
+									<img alt="Logo" src="./assets/img/logo.webp">
+								</picture>
+							</a>
+							<div class="header__menu menu">
+								<nav class="menu__body">
+									<ul class="menu__list">
+										<li class="menu__item">
+											<a href="index.html" class="menu__link">Головна</a>
+										</li>
+										<li class="menu__item">
+											<a href="rooms.html" class="menu__link">Номери</a>
+										</li>
+										<li class="menu__item">
+											<a href="barandcafe.html" class="menu__link">Bar&amp;Cafe</a>
+										</li>
+										<li class="menu__item">
+											<a href="#" class="menu__link">Конференц зал</a>
+										</li>
+										<li class="menu__item">
+											<a href="#" data-fls-scrollto=".footer" class="menu__link">Контакти</a>
+										</li>
+									</ul>
+								</nav>
+							</div>
+							<!--
+<fetch url="@components/layout/menu/menu.json">
+<each loop='item in response'>
+</each>
+</fetch>
+-->
+						</div>
+						<div class="header__actions action-header">
+							<div data-fls-dynamic=".menu__body, 767.98" class="action-header__lang-block">
+								<ul class="action-header__lang-list">
+									<li class="action-header__lang-item action-header__lang-item--active">
+										<a href="index.html" data-text="UA" class="action-header__lang-link action-header__lang-link--active">UA</a>
+									</li>
+									<li class="action-header__lang-item">
+										<a href="#" data-text="EN" class="action-header__lang-link">EN</a>
+									</li>
+								</ul>
+							</div>
+							<div data-fls-dynamic=".menu__body, 767.98" class="action-header__tel-block">
+								<svg class="action-header__tel-svg" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24">
+									<path d="M9.36556 10.6821C10.302 12.3288 11.6712 13.698 13.3179 14.6344L14.2024 13.3961C14.4965 12.9845 15.0516 12.8573 15.4956 13.0998C16.9024 13.8683 18.4571 14.3353 20.0789 14.4637C20.599 14.5049 21 14.9389 21 15.4606V19.9234C21 20.4361 20.6122 20.8657 20.1022 20.9181C19.5723 20.9726 19.0377 21 18.5 21C9.93959 21 3 14.0604 3 5.5C3 4.96227 3.02742 4.42771 3.08189 3.89776C3.1343 3.38775 3.56394 3 4.07665 3H8.53942C9.0611 3 9.49513 3.40104 9.5363 3.92109C9.66467 5.54288 10.1317 7.09764 10.9002 8.50444C11.1427 8.9484 11.0155 9.50354 10.6039 9.79757L9.36556 10.6821ZM6.84425 10.0252L8.7442 8.66809C8.20547 7.50514 7.83628 6.27183 7.64727 5H5.00907C5.00303 5.16632 5 5.333 5 5.5C5 12.9558 11.0442 19 18.5 19C18.667 19 18.8337 18.997 19 18.9909V16.3527C17.7282 16.1637 16.4949 15.7945 15.3319 15.2558L13.9748 17.1558C13.4258 16.9425 12.8956 16.6915 12.3874 16.4061L12.3293 16.373C10.3697 15.2587 8.74134 13.6303 7.627 11.6707L7.59394 11.6126C7.30849 11.1044 7.05754 10.5742 6.84425 10.0252Z" fill="#121212"></path>
+								</svg>
+								<ul class="action-header__tel-list">
+									<li class="action-header__tel-item">
+										<a href="#" data-text="+38 067 150 44 44" class="action-header__tel-link">+38 067 150 44 44</a>
+									</li>
+									<li class="action-header__tel-item">
+										<a href="#" data-text="+38 056 744 07 07" class="action-header__tel-link">+38 056 744 07 07</a>
+									</li>
+								</ul>
+							</div>
+							<button data-fls-dynamic=".menu__body, 767.98" data-fls-button="" class="action-header__button button button--golden">Забронювати</button>
+							<button type="button" data-fls-menu="" class="action-header__icon icon-menu">
+								<span></span>
+							</button>
+						</div>
+					</div>
+				</div>
+			</header>
+			<main class="page">
+				<div data-fls-barandcafe="" class="barandcafe page--barandcafe">
+					<section data-fls-hero="" class="hero">
+						<picture>
+							<source media="(max-width: 600px)" srcset="./assets/img/hero/bg-3-600.webp" type="image/webp">
+							<source media="(max-width: 1200px)" srcset="./assets/img/hero/bg-3-1200.webp" type="image/webp">
+							<img class="hero__bg" alt="Image" src="./assets/img/hero/bg-3.webp">
+						</picture>
+						<div class="hero__container">
+							<div class="hero__content">
+								<h1 class="hero__title">Axelhof Bar & Cafe</h1>
+								<div class="hero__parahraph">
+									<p class="hero__text">
+										AXELHOF BAR & CAFE — це місце, де затишок і стиль зустрічаються, створюючи ідеальну
+						атмосферу для приємного відпочинку.
+									</p>
+								</div>
+								<button type="button" class="hero__button button button--golden">Ознайомитися з меню кафе-бару</button>
+							</div>
+						</div>
+						<div data-fls-breakfastable="" class="breakfastable">
+							<svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 58 58" fill="none">
+								<rect rx="29" fill="#E8C468"></rect>
+								<path d="M42.7364 13.7368V44.2631H39.6837V33.5789H33.5785V22.8947C33.5785 17.8369 37.6786 13.7368 42.7364 13.7368ZM39.6837 17.5984C38.4169 18.3158 36.6311 20.1016 36.6311 22.8947V30.5263H39.6837V17.5984ZM24.4206 31.9V44.2631H21.368V31.9C17.8845 31.1928 15.2627 28.1132 15.2627 24.421V15.2631H18.3153V25.9473H21.368V15.2631H24.4206V25.9473H27.4732V15.2631H30.5259V24.421C30.5259 28.1132 27.9039 31.1928 24.4206 31.9Z" fill="black"></path>
+							</svg>
+							<div class="breakfastable__text">Подача сніданку з 07:30 до 10:00 у будні дні, з 07:30 до 11:00 у вихідні.</div>
+						</div>
+					</section>
+				</div>
+			</main>
+			<footer data-fls-watcher="navigator" data-fls-footer="" class="footer">
+				<div class="footer__top top-footer">
+					<div class="top-footer__container">
+						<div class="top-footer__content">
+							<div class="top-footer__column">
+								<div data-fls-spollers="none" class="top-footer__spollers">
+									<details class="top-footer__spollers-item">
+										<summary class="top-footer__spollers-title">Контакти</summary>
+										<div class="top-footer__spollers-body">
+											<div class="top-footer__parahraph">
+												<p class="top-footer__text">вул. Мечникова 14/44</p>
+												<p class="top-footer__text">м. Дніпро, 49000</p>
+												<p class="top-footer__text">Україна</p>
+											</div>
+										</div>
+									</details>
+								</div>
+							</div>
+							<div class="top-footer__column">
+								<a href="#" class="top-footer__logo">
+									<picture>
+										<img alt="Logo" src="./assets/img/logo-footer.webp">
+									</picture>
+								</a>
+							</div>
+							<div class="top-footer__column">
+								<div data-fls-spollers="none" class="top-footer__spollers">
+									<details class="top-footer__spollers-item">
+										<summary class="top-footer__spollers-title">Зв'язок</summary>
+										<div class="top-footer__spollers-body">
+											<div class="top-footer__tel-block">
+												<div class="top-footer__tel-title">Телефони:</div>
+												<ul class="top-footer__tel-list">
+													<li class="top-footer__tel-item">
+														<a href="#" class="top-footer__tel-link">+38 056 744 07
+												07</a>
+													</li>
+													<li class="top-footer__tel-item">
+														<a href="#" class="top-footer__tel-link">+38 067 150 44
+												44</a>
+													</li>
+												</ul>
+											</div>
+											<div class="top-footer__tel-blockmob">
+												<ul class="top-footer__tel-list">
+													<li class="top-footer__tel-item">
+														<a href="#" class="top-footer__tel-link">+38 056 744 07
+												07</a>
+													</li>
+													<li class="top-footer__tel-item">
+														<a href="#" class="top-footer__tel-link">+38 067 150 44
+												44</a>
+													</li>
+												</ul>
+											</div>
+											<div class="top-footer__email">
+												Email:
+												<a href="#" class="top-footer__email-link">info@axelhofhotel.com</a>
+											</div>
+											<div class="top-footer__time">Рецепція: 24/7</div>
+										</div>
+									</details>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="footer__center center-footer">
+					<div class="center-footer__container">
+						<div class="center-footer__content">
+							<ul class="center-footer__list-social">
+								<li class="center-footer__item-social">
+									<a href="#" class="center-footer__link-social">
+										<picture>
+											<img class="center-footer__image-default" alt="Image" src="./assets/img/social/insta.webp">
+										</picture>
+										<picture>
+											<img class="center-footer__image-hover" alt="Image" src="./assets/img/social/insta-hover.webp">
+										</picture>
+									</a>
+								</li>
+								<li class="center-footer__item-social">
+									<a href="#" class="center-footer__link-social">
+										<picture>
+											<img class="center-footer__image-default" alt="Image" src="./assets/img/social/facebook.webp">
+										</picture>
+										<picture>
+											<img class="center-footer__image-hover" alt="Image" src="./assets/img/social/facebook-hover.webp">
+										</picture>
+									</a>
+								</li>
+								<li class="center-footer__item-social">
+									<a href="#" class="center-footer__link-social">
+										<picture>
+											<img class="center-footer__image-default" alt="Image" src="./assets/img/social/tg.webp">
+										</picture>
+										<picture>
+											<img class="center-footer__image-hover" alt="Image" src="./assets/img/social/tg-hover.webp">
+										</picture>
+									</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+				<div class="footer__bottom bottom-footer">
+					<div class="bottom-footer__container">
+						<div class="bottom-footer__content">
+							<div class="bottom-footer__copy">© 2025 Axelhof Boutique Hotel. Всі права захищено.</div>
+							<button class="bottom-footer__button button button--golden">Забронювати</button>
+						</div>
+					</div>
+				</div>
+			</footer>
+		</div>
+	</body>
+</html>

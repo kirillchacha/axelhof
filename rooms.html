@@ -1,0 +1,1143 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="preload" href="./assets/fonts/NevaC-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="preload" href="./assets/fonts/NevaC-Bold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+		<link rel="shortcut icon" href="./assets/img/favicon.ico">
+		<title>rooms</title>
+		<script type="module" crossorigin="" src="./js/rooms.min.js?v=1773929432519"></script>
+		<link rel="modulepreload" crossorigin="" href="./js/common.min.js?v=1773929432519">
+		<link rel="modulepreload" crossorigin="" href="./js/main.min.js?v=1773929432519">
+		<link rel="modulepreload" crossorigin="" href="./js/blockformbook.min.js?v=1773929432519">
+		<link rel="stylesheet" crossorigin="" href="./css/main.min.css?v=1773929432519">
+		<link rel="stylesheet" crossorigin="" href="./css/blockformbook.min.css?v=1773929432519">
+		<link rel="stylesheet" crossorigin="" href="./css/rooms.min.css?v=1773929432519">
+	</head>
+	<body>
+		<div class="wrapper">
+			<header data-fls-header="" data-fls-header-scroll="" data-fls-header-scroll-show="" class="header">
+				<div class="header__container">
+					<div class="header__content">
+						<div class="header__logo-and-menu">
+							<a href="#" class="header__logo">
+								<picture>
+									<img alt="Logo" src="./assets/img/logo.webp">
+								</picture>
+							</a>
+							<div class="header__menu menu">
+								<nav class="menu__body">
+									<ul class="menu__list">
+										<li class="menu__item">
+											<a href="index.html" class="menu__link">Головна</a>
+										</li>
+										<li class="menu__item">
+											<a href="rooms.html" data-text="Номери" class="menu__link menu__link--active">Номери</a>
+										</li>
+										<li class="menu__item">
+											<a href="barandcafe.html" class="menu__link">Bar&amp;Cafe</a>
+										</li>
+										<li class="menu__item">
+											<a href="#" class="menu__link">Конференц зал</a>
+										</li>
+										<li class="menu__item">
+											<a href="#" data-fls-scrollto=".footer" class="menu__link">Контакти</a>
+										</li>
+									</ul>
+								</nav>
+							</div>
+							<!--
+<fetch url="@components/layout/menu/menu.json">
+<each loop='item in response'>
+</each>
+</fetch>
+-->
+						</div>
+						<div class="header__actions action-header">
+							<div data-fls-dynamic=".menu__body, 767.98" class="action-header__lang-block">
+								<ul class="action-header__lang-list">
+									<li class="action-header__lang-item action-header__lang-item--active">
+										<a href="index.html" data-text="UA" class="action-header__lang-link action-header__lang-link--active">UA</a>
+									</li>
+									<li class="action-header__lang-item">
+										<a href="#" data-text="EN" class="action-header__lang-link">EN</a>
+									</li>
+								</ul>
+							</div>
+							<div data-fls-dynamic=".menu__body, 767.98" class="action-header__tel-block">
+								<svg class="action-header__tel-svg" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 24 24">
+									<path d="M9.36556 10.6821C10.302 12.3288 11.6712 13.698 13.3179 14.6344L14.2024 13.3961C14.4965 12.9845 15.0516 12.8573 15.4956 13.0998C16.9024 13.8683 18.4571 14.3353 20.0789 14.4637C20.599 14.5049 21 14.9389 21 15.4606V19.9234C21 20.4361 20.6122 20.8657 20.1022 20.9181C19.5723 20.9726 19.0377 21 18.5 21C9.93959 21 3 14.0604 3 5.5C3 4.96227 3.02742 4.42771 3.08189 3.89776C3.1343 3.38775 3.56394 3 4.07665 3H8.53942C9.0611 3 9.49513 3.40104 9.5363 3.92109C9.66467 5.54288 10.1317 7.09764 10.9002 8.50444C11.1427 8.9484 11.0155 9.50354 10.6039 9.79757L9.36556 10.6821ZM6.84425 10.0252L8.7442 8.66809C8.20547 7.50514 7.83628 6.27183 7.64727 5H5.00907C5.00303 5.16632 5 5.333 5 5.5C5 12.9558 11.0442 19 18.5 19C18.667 19 18.8337 18.997 19 18.9909V16.3527C17.7282 16.1637 16.4949 15.7945 15.3319 15.2558L13.9748 17.1558C13.4258 16.9425 12.8956 16.6915 12.3874 16.4061L12.3293 16.373C10.3697 15.2587 8.74134 13.6303 7.627 11.6707L7.59394 11.6126C7.30849 11.1044 7.05754 10.5742 6.84425 10.0252Z" fill="#121212"></path>
+								</svg>
+								<ul class="action-header__tel-list">
+									<li class="action-header__tel-item">
+										<a href="#" data-text="+38 067 150 44 44" class="action-header__tel-link">+38 067 150 44 44</a>
+									</li>
+									<li class="action-header__tel-item">
+										<a href="#" data-text="+38 056 744 07 07" class="action-header__tel-link">+38 056 744 07 07</a>
+									</li>
+								</ul>
+							</div>
+							<button data-fls-dynamic=".menu__body, 767.98" data-fls-button="" class="action-header__button button button--golden">Забронювати</button>
+							<button type="button" data-fls-menu="" class="action-header__icon icon-menu">
+								<span></span>
+							</button>
+						</div>
+					</div>
+				</div>
+			</header>
+			<main class="page">
+				<div data-fls-rooms="" class="rooms page--rooms">
+					<section data-fls-hero="" class="hero">
+						<picture>
+							<source media="(max-width: 600px)" srcset="./assets/img/hero/bg-1-600.webp" type="image/webp">
+							<source media="(max-width: 1200px)" srcset="./assets/img/hero/bg-1-1200.webp" type="image/webp">
+							<img class="hero__bg" alt="Image" src="./assets/img/hero/bg-1.webp">
+						</picture>
+						<div class="hero__container">
+							<div class="hero__content">
+								<h1 class="hero__title">Номери</h1>
+								<div class="hero__parahraph">
+									<p class="hero__text">
+										Відчуйте комфорт, що надихає. Кожен номер — це гармонійне поєднання елегантності, тепла та бездоганної уваги до найменших деталей.
+									</p>
+								</div>
+								<!-- <button type="button" class="hero__button button button--golden">Ознайомитися з меню кафе-бару</button> -->
+								<div data-fls-blockformbook="" class="blockformbook">
+									<div class="blockformbook__content">
+										<form data-fls-form="" action="#" method="post" class="blockformbook__form">
+											<div class="blockformbook__item">
+												<div class="blockformbook__line">
+													<label for="Check-in-time-datepicker" class="blockformbook__label">Дата заїзду</label>
+													<div class="blockformbook__input-block js-date-picker">
+														<svg class="blockformbook__svg" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16">
+															<path d="M5.3335 1.33325V3.99992" stroke="#E8C468" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"></path>
+															<path d="M10.6665 1.33325V3.99992" stroke="#E8C468" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"></path>
+															<path d="M12.6667 2.66675H3.33333C2.59695 2.66675 2 3.2637 2 4.00008V13.3334C2 14.0698 2.59695 14.6667 3.33333 14.6667H12.6667C13.403 14.6667 14 14.0698 14 13.3334V4.00008C14 3.2637 13.403 2.66675 12.6667 2.66675Z" stroke="#E8C468" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"></path>
+															<path d="M2 6.66675H14" stroke="#E8C468" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"></path>
+														</svg>
+														<input id="Check-in-time-datepicker" autocomplete="off" type="text" name="calendar-check-in" data-error="Помилка" placeholder="Оберіть дату" class="blockformbook__input input js-date-picker-input">
+														<div id="calendar" class="blockformbook__calendar date-calendar js-date-picker-calendar"></div>
+													</div>
+												</div>
+											</div>
+											<div class="blockformbook__item">
+												<div class="blockformbook__line">
+													<label for="departure-date-datepicker" class="blockformbook__label">Дата виїзду</label>
+													<div class="blockformbook__input-block js-date-picker">
+														<svg class="blockformbook__svg" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16">
+															<path d="M5.3335 1.33325V3.99992" stroke="#E8C468" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"></path>
+															<path d="M10.6665 1.33325V3.99992" stroke="#E8C468" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"></path>
+															<path d="M12.6667 2.66675H3.33333C2.59695 2.66675 2 3.2637 2 4.00008V13.3334C2 14.0698 2.59695 14.6667 3.33333 14.6667H12.6667C13.403 14.6667 14 14.0698 14 13.3334V4.00008C14 3.2637 13.403 2.66675 12.6667 2.66675Z" stroke="#E8C468" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"></path>
+															<path d="M2 6.66675H14" stroke="#E8C468" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"></path>
+														</svg>
+														<input id="departure-date-datepicker" autocomplete="off" type="text" name="calendar-departure" data-error="Помилка" placeholder="Оберіть дату" class="blockformbook__input input js-date-picker-input">
+														<div id="calendar" class="blockformbook__calendar date-calendar js-date-picker-calendar"></div>
+													</div>
+												</div>
+											</div>
+											<div class="blockformbook__item">
+												<div class="blockformbook__line">
+													<label for="guests" class="blockformbook__label">Гості</label>
+													<div class="blockformbook__input-block">
+														<svg class="blockformbook__svg" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 16 16">
+															<path d="M10.6668 14V12.6667C10.6668 11.9594 10.3859 11.2811 9.88578 10.781C9.38568 10.281 8.70741 10 8.00016 10H4.00016C3.29292 10 2.61464 10.281 2.11454 10.781C1.61445 11.2811 1.3335 11.9594 1.3335 12.6667V14" stroke="#E8C468" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"></path>
+															<path d="M6.00016 7.33333C7.47292 7.33333 8.66683 6.13943 8.66683 4.66667C8.66683 3.19391 7.47292 2 6.00016 2C4.5274 2 3.3335 3.19391 3.3335 4.66667C3.3335 6.13943 4.5274 7.33333 6.00016 7.33333Z" stroke="#E8C468" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"></path>
+															<path d="M14.6665 14V12.6667C14.6661 12.0758 14.4694 11.5019 14.1074 11.0349C13.7454 10.5679 13.2386 10.2344 12.6665 10.0867" stroke="#E8C468" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"></path>
+															<path d="M10.6665 2.08667C11.2401 2.23354 11.7485 2.56714 12.1116 3.03488C12.4747 3.50262 12.6717 4.07789 12.6717 4.67C12.6717 5.26212 12.4747 5.83739 12.1116 6.30513C11.7485 6.77287 11.2401 7.10647 10.6665 7.25334" stroke="#E8C468" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round"></path>
+														</svg>
+														<input id="guests" data-fls-input="" autocomplete="off" type="text" name="form[]" data-error="Помилка" placeholder="2 гості" class="blockformbook__input input">
+													</div>
+												</div>
+											</div>
+											<div class="blockformbook__item">
+												<button type="submit" class="blockformbook__button button">Забронювати</button>
+											</div>
+										</form>
+									</div>
+								</div>
+							</div>
+						</div>
+						<!-- <include src="@components/custom/breakfastable/breakfastable.html"></include> -->
+					</section>
+					<section data-fls-watcher="" data-fls-listofnumber="" class="listofnumber">
+						<div class="listofnumber__table table-listofnumber">
+							<div class="table-listofnumber__close"></div>
+							<div class="table-listofnumber__content">
+								<div class="table-listofnumber__left">
+									<svg xmlns="http://www.w3.org/2000/svg" width="6" height="36" viewbox="0 0 6 36" fill="none">
+										<g clip-path="url(#clip0_202_537)">
+											<path d="M5.38636 0L5.04544 25.0909H1.09091L0.750001 0H5.38636ZM3.06818 35.1818C2.22727 35.1818 1.50568 34.8807 0.903409 34.2784C0.301136 33.6761 0 32.9545 0 32.1136C0 31.2727 0.301136 30.5511 0.903409 29.9488C1.50568 29.3466 2.22727 29.0454 3.06818 29.0454C3.90909 29.0454 4.63068 29.3466 5.23296 29.9488C5.83525 30.5511 6.13636 31.2727 6.13636 32.1136C6.13636 32.6704 5.99432 33.1818 5.71024 33.6477C5.43748 34.1136 5.06816 34.4886 4.60228 34.7727C4.14773 35.0454 3.63636 35.1818 3.06818 35.1818Z" fill="black"></path>
+										</g>
+										<defs>
+											<clipPath id="clip0_202_537">
+												<rect width="6" height="36" fill="white"></rect>
+											</clipPath>
+										</defs>
+									</svg>
+								</div>
+								<div class="table-listofnumber__right">
+									<div class="table-listofnumber__text">Кожен номер готелю обладнаний сучасним оснащенням:</div>
+									<ul class="table-listofnumber__list">
+										<li class="table-listofnumber__item">Wi-Fi доступ до мережі Інтернет</li>
+										<li class="table-listofnumber__item">Супутникове TV</li>
+										<li class="table-listofnumber__item">LCD-телевізор</li>
+										<li class="table-listofnumber__item">Персональний сейф</li>
+										<li class="table-listofnumber__item">Індивідуальна система клімат-контролю</li>
+										<li class="table-listofnumber__item">Телефон із виходом на локальні та міжміські лінії</li>
+										<li class="table-listofnumber__item">Міні-бар</li>
+										<li class="table-listofnumber__item">Набір для приготування чаю та кави</li>
+										<li class="table-listofnumber__item">Кавомашина</li>
+										<li class="table-listofnumber__item">Якісні косметичні засоби у ванній кімнаті</li>
+										<li class="table-listofnumber__item">Ванна кімната з підігрівом підлоги, телефоном та феном</li>
+									</ul>
+								</div>
+							</div>
+						</div>
+						<div class="listofnumber__items">
+							<div class="listofnumber__item">
+								<div class="listofnumber__container">
+									<div class="listofnumber__content">
+										<div class="listofnumber__left">
+											<!-- Оболонка слайдера -->
+											<div data-fls-slider="" class="listofnumber__slider swiper">
+												<!-- Частина слайдера, що рухається -->
+												<div data-fls-gallery="" class="listofnumber__wrapper swiper-wrapper">
+													<!-- Слайд -->
+													<a href="./assets/img/standartroom/image-1.webp" class="listofnumber__slide swiper-slide">
+														<picture>
+															<source media="(max-width: 600px)" srcset="./assets/img/standartroom/image-1-600.webp" type="image/webp">
+															<source media="(max-width: 1200px)" srcset="./assets/img/standartroom/image-1-1200.webp" type="image/webp">
+															<img class="listofnumber__image" alt="Image" src="./assets/img/standartroom/image-1.webp">
+														</picture>
+													</a>
+													<a href="./assets/img/standartroom/image-2.webp" class="listofnumber__slide swiper-slide">
+														<picture>
+															<source media="(max-width: 600px)" srcset="./assets/img/standartroom/image-2-600.webp" type="image/webp">
+															<img class="listofnumber__image" alt="Image" src="./assets/img/standartroom/image-2.webp">
+														</picture>
+													</a>
+													<a href="./assets/img/standartroom/image-3.webp" class="listofnumber__slide swiper-slide">
+														<picture>
+															<source media="(max-width: 600px)" srcset="./assets/img/standartroom/image-3-600.webp" type="image/webp">
+															<img class="listofnumber__image" alt="Image" src="./assets/img/standartroom/image-3.webp">
+														</picture>
+													</a>
+													<a href="./assets/img/standartroom/image-4.webp" class="listofnumber__slide swiper-slide">
+														<picture>
+															<source media="(max-width: 600px)" srcset="./assets/img/standartroom/image-4-600.webp" type="image/webp">
+															<img class="listofnumber__image" alt="Image" src="./assets/img/standartroom/image-4.webp">
+														</picture>
+													</a>
+												</div>
+											</div>
+											<div data-fls-slider="" class="listofnumber__slider-mini swiper">
+												<!-- Частина слайдера, що рухається -->
+												<div class="listofnumber__wrapper-mini swiper-wrapper">
+													<!-- Слайд -->
+													<div class="listofnumber__slide-mini swiper-slide">
+														<picture>
+															<source media="(max-width: 600px)" srcset="./assets/img/standartroom/image-1-600.webp" type="image/webp">
+															<source media="(max-width: 1200px)" srcset="./assets/img/standartroom/image-1-1200.webp" type="image/webp">
+															<img class="listofnumber__image-mini" alt="Image" src="./assets/img/standartroom/image-1.webp">
+														</picture>
+													</div>
+													<div class="listofnumber__slide-mini swiper-slide">
+														<picture>
+															<source media="(max-width: 600px)" srcset="./assets/img/standartroom/image-2-600.webp" type="image/webp">
+															<img class="listofnumber__image-mini" alt="Image" src="./assets/img/standartroom/image-2.webp">
+														</picture>
+													</div>
+													<div class="listofnumber__slide-mini swiper-slide">
+														<picture>
+															<source media="(max-width: 600px)" srcset="./assets/img/standartroom/image-3-600.webp" type="image/webp">
+															<img class="listofnumber__image-mini" alt="Image" src="./assets/img/standartroom/image-3.webp">
+														</picture>
+													</div>
+													<div class="listofnumber__slide-mini swiper-slide">
+														<picture>
+															<source media="(max-width: 600px)" srcset="./assets/img/standartroom/image-4-600.webp" type="image/webp">
+															<img class="listofnumber__image-mini" alt="Image" src="./assets/img/standartroom/image-4.webp">
+														</picture>
+													</div>
+												</div>
+											</div>
+										</div>
+										<div class="listofnumber__right right-listofnumber">
+											<div class="right-listofnumber__title-block">
+												<h2 class="right-listofnumber__title">Стандарт</h2>
+												<div class="right-listofnumber__subtitle">22 м² • Queen Size Bed</div>
+												<div class="right-listofnumber__parahraph">
+													<p class="right-listofnumber__text">
+														Затишний однокімнатний номер площею 22 м². У номері є
+									робочий
+									стіл,
+									ліжко «queen size», LCD телевізор, міні-бар та журнальний столик з кріслом. Також у номері є
+									шафа з додатковими подушками та персональним сейфом. Меблі для номеру спеціально виготовлені
+									на
+									італійських фабриках «Busnelli Adamo» і «Bianchini».
+													</p>
+													<p class="right-listofnumber__text">
+														Ванна кімната оздоблена натуральним мармуром, з підігрівом
+									підлоги
+									та
+									обладнана душовою кабіною, телефоном, феном та якісними косметичними засобами. Також номер
+									обладнаний чайником, кавомашиною та набором для приготування чаю та кави.
+													</p>
+												</div>
+											</div>
+											<ul class="right-listofnumber__list">
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Комфортне ліжко Queen Size
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Кондиціонер
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													LCD TV 55"
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Швидкісний Wi-Fi
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Сейф
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Міні-бар
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Сніданок
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Робоча зона
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Охороняємий паркінг
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Кондиціонер
+												</li>
+											</ul>
+											<div class="right-listofnumber__price">
+												Вартість за добу —
+												<span>3 820 грн одномісне / 4 420 грн
+								двомісне
+								розміщення</span>
+											</div>
+											<button type="button" class="right-listofnumber__button button button--golden">Забронювати
+							Номер</button>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="listofnumber__item">
+								<div class="listofnumber__container">
+									<div class="listofnumber__content">
+										<div class="listofnumber__left">
+											<!-- Оболонка слайдера -->
+											<div data-fls-slider="" class="listofnumber__slider swiper">
+												<!-- Частина слайдера, що рухається -->
+												<div data-fls-gallery="" class="listofnumber__wrapper swiper-wrapper">
+													<!-- Слайд -->
+													<a href="./assets/img/standartroom/image-1.webp" class="listofnumber__slide swiper-slide">
+														<picture>
+															<source media="(max-width: 600px)" srcset="./assets/img/standartroom/image-1-600.webp" type="image/webp">
+															<source media="(max-width: 1200px)" srcset="./assets/img/standartroom/image-1-1200.webp" type="image/webp">
+															<img class="listofnumber__image" alt="Image" src="./assets/img/standartroom/image-1.webp">
+														</picture>
+													</a>
+													<a href="./assets/img/standartroom/image-2.webp" class="listofnumber__slide swiper-slide">
+														<picture>
+															<source media="(max-width: 600px)" srcset="./assets/img/standartroom/image-2-600.webp" type="image/webp">
+															<img class="listofnumber__image" alt="Image" src="./assets/img/standartroom/image-2.webp">
+														</picture>
+													</a>
+													<a href="./assets/img/standartroom/image-3.webp" class="listofnumber__slide swiper-slide">
+														<picture>
+															<source media="(max-width: 600px)" srcset="./assets/img/standartroom/image-3-600.webp" type="image/webp">
+															<img class="listofnumber__image" alt="Image" src="./assets/img/standartroom/image-3.webp">
+														</picture>
+													</a>
+													<a href="./assets/img/standartroom/image-4.webp" class="listofnumber__slide swiper-slide">
+														<picture>
+															<source media="(max-width: 600px)" srcset="./assets/img/standartroom/image-4-600.webp" type="image/webp">
+															<img class="listofnumber__image" alt="Image" src="./assets/img/standartroom/image-4.webp">
+														</picture>
+													</a>
+												</div>
+											</div>
+											<div data-fls-slider="" class="listofnumber__slider-mini swiper">
+												<!-- Частина слайдера, що рухається -->
+												<div class="listofnumber__wrapper-mini swiper-wrapper">
+													<!-- Слайд -->
+													<div class="listofnumber__slide-mini swiper-slide">
+														<picture>
+															<source media="(max-width: 600px)" srcset="./assets/img/standartroom/image-1-600.webp" type="image/webp">
+															<source media="(max-width: 1200px)" srcset="./assets/img/standartroom/image-1-1200.webp" type="image/webp">
+															<img class="listofnumber__image-mini" alt="Image" src="./assets/img/standartroom/image-1.webp">
+														</picture>
+													</div>
+													<div class="listofnumber__slide-mini swiper-slide">
+														<picture>
+															<source media="(max-width: 600px)" srcset="./assets/img/standartroom/image-2-600.webp" type="image/webp">
+															<img class="listofnumber__image-mini" alt="Image" src="./assets/img/standartroom/image-2.webp">
+														</picture>
+													</div>
+													<div class="listofnumber__slide-mini swiper-slide">
+														<picture>
+															<source media="(max-width: 600px)" srcset="./assets/img/standartroom/image-3-600.webp" type="image/webp">
+															<img class="listofnumber__image-mini" alt="Image" src="./assets/img/standartroom/image-3.webp">
+														</picture>
+													</div>
+													<div class="listofnumber__slide-mini swiper-slide">
+														<picture>
+															<source media="(max-width: 600px)" srcset="./assets/img/standartroom/image-4-600.webp" type="image/webp">
+															<img class="listofnumber__image-mini" alt="Image" src="./assets/img/standartroom/image-4.webp">
+														</picture>
+													</div>
+												</div>
+											</div>
+										</div>
+										<div class="listofnumber__right right-listofnumber">
+											<div class="right-listofnumber__title-block">
+												<h2 class="right-listofnumber__title">Покращений</h2>
+												<div class="right-listofnumber__subtitle">22 м² • Queen Size Bed</div>
+												<div class="right-listofnumber__parahraph">
+													<p class="right-listofnumber__text">
+														Затишний однокімнатний номер площею 22 м². У номері є
+									робочий
+									стіл,
+									ліжко «queen size», LCD телевізор, міні-бар та журнальний столик з кріслом. Також у номері є
+									шафа з додатковими подушками та персональним сейфом. Меблі для номеру спеціально виготовлені
+									на
+									італійських фабриках «Busnelli Adamo» і «Bianchini».
+													</p>
+													<p class="right-listofnumber__text">
+														Ванна кімната оздоблена натуральним мармуром, з підігрівом
+									підлоги
+									та
+									обладнана душовою кабіною, телефоном, феном та якісними косметичними засобами. Також номер
+									обладнаний чайником, кавомашиною та набором для приготування чаю та кави.
+													</p>
+												</div>
+											</div>
+											<ul class="right-listofnumber__list">
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Комфортне ліжко Queen Size
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Кондиціонер
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													LCD TV 55"
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Швидкісний Wi-Fi
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Сейф
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Міні-бар
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Сніданок
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Робоча зона
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Охороняємий паркінг
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Кондиціонер
+												</li>
+											</ul>
+											<div class="right-listofnumber__price">
+												Вартість за добу —
+												<span>3 820 грн одномісне / 4 420 грн
+								двомісне
+								розміщення</span>
+											</div>
+											<button type="button" class="right-listofnumber__button button button--golden">Забронювати
+							Номер</button>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="listofnumber__item">
+								<div class="listofnumber__container">
+									<div class="listofnumber__content">
+										<div class="listofnumber__left">
+											<!-- Оболонка слайдера -->
+											<div data-fls-slider="" class="listofnumber__slider swiper">
+												<!-- Частина слайдера, що рухається -->
+												<div data-fls-gallery="" class="listofnumber__wrapper swiper-wrapper">
+													<!-- Слайд -->
+													<a href="./assets/img/standartroom/image-1.webp" class="listofnumber__slide swiper-slide">
+														<picture>
+															<source media="(max-width: 600px)" srcset="./assets/img/standartroom/image-1-600.webp" type="image/webp">
+															<source media="(max-width: 1200px)" srcset="./assets/img/standartroom/image-1-1200.webp" type="image/webp">
+															<img class="listofnumber__image" alt="Image" src="./assets/img/standartroom/image-1.webp">
+														</picture>
+													</a>
+													<a href="./assets/img/standartroom/image-2.webp" class="listofnumber__slide swiper-slide">
+														<picture>
+															<source media="(max-width: 600px)" srcset="./assets/img/standartroom/image-2-600.webp" type="image/webp">
+															<img class="listofnumber__image" alt="Image" src="./assets/img/standartroom/image-2.webp">
+														</picture>
+													</a>
+													<a href="./assets/img/standartroom/image-3.webp" class="listofnumber__slide swiper-slide">
+														<picture>
+															<source media="(max-width: 600px)" srcset="./assets/img/standartroom/image-3-600.webp" type="image/webp">
+															<img class="listofnumber__image" alt="Image" src="./assets/img/standartroom/image-3.webp">
+														</picture>
+													</a>
+													<a href="./assets/img/standartroom/image-4.webp" class="listofnumber__slide swiper-slide">
+														<picture>
+															<source media="(max-width: 600px)" srcset="./assets/img/standartroom/image-4-600.webp" type="image/webp">
+															<img class="listofnumber__image" alt="Image" src="./assets/img/standartroom/image-4.webp">
+														</picture>
+													</a>
+												</div>
+											</div>
+											<div data-fls-slider="" class="listofnumber__slider-mini swiper">
+												<!-- Частина слайдера, що рухається -->
+												<div class="listofnumber__wrapper-mini swiper-wrapper">
+													<!-- Слайд -->
+													<div class="listofnumber__slide-mini swiper-slide">
+														<picture>
+															<source media="(max-width: 600px)" srcset="./assets/img/standartroom/image-1-600.webp" type="image/webp">
+															<source media="(max-width: 1200px)" srcset="./assets/img/standartroom/image-1-1200.webp" type="image/webp">
+															<img class="listofnumber__image-mini" alt="Image" src="./assets/img/standartroom/image-1.webp">
+														</picture>
+													</div>
+													<div class="listofnumber__slide-mini swiper-slide">
+														<picture>
+															<source media="(max-width: 600px)" srcset="./assets/img/standartroom/image-2-600.webp" type="image/webp">
+															<img class="listofnumber__image-mini" alt="Image" src="./assets/img/standartroom/image-2.webp">
+														</picture>
+													</div>
+													<div class="listofnumber__slide-mini swiper-slide">
+														<picture>
+															<source media="(max-width: 600px)" srcset="./assets/img/standartroom/image-3-600.webp" type="image/webp">
+															<img class="listofnumber__image-mini" alt="Image" src="./assets/img/standartroom/image-3.webp">
+														</picture>
+													</div>
+													<div class="listofnumber__slide-mini swiper-slide">
+														<picture>
+															<source media="(max-width: 600px)" srcset="./assets/img/standartroom/image-4-600.webp" type="image/webp">
+															<img class="listofnumber__image-mini" alt="Image" src="./assets/img/standartroom/image-4.webp">
+														</picture>
+													</div>
+												</div>
+											</div>
+										</div>
+										<div class="listofnumber__right right-listofnumber">
+											<div class="right-listofnumber__title-block">
+												<h2 class="right-listofnumber__title">Покращений ТВІН</h2>
+												<div class="right-listofnumber__subtitle">22 м² • Queen Size Bed</div>
+												<div class="right-listofnumber__parahraph">
+													<p class="right-listofnumber__text">
+														Затишний однокімнатний номер площею 22 м². У номері є
+									робочий
+									стіл,
+									ліжко «queen size», LCD телевізор, міні-бар та журнальний столик з кріслом. Також у номері є
+									шафа з додатковими подушками та персональним сейфом. Меблі для номеру спеціально виготовлені
+									на
+									італійських фабриках «Busnelli Adamo» і «Bianchini».
+													</p>
+													<p class="right-listofnumber__text">
+														Ванна кімната оздоблена натуральним мармуром, з підігрівом
+									підлоги
+									та
+									обладнана душовою кабіною, телефоном, феном та якісними косметичними засобами. Також номер
+									обладнаний чайником, кавомашиною та набором для приготування чаю та кави.
+													</p>
+												</div>
+											</div>
+											<ul class="right-listofnumber__list">
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Комфортне ліжко Queen Size
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Кондиціонер
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													LCD TV 55"
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Швидкісний Wi-Fi
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Сейф
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Міні-бар
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Сніданок
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Робоча зона
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Охороняємий паркінг
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Кондиціонер
+												</li>
+											</ul>
+											<div class="right-listofnumber__price">
+												Вартість за добу —
+												<span>3 820 грн одномісне / 4 420 грн
+								двомісне
+								розміщення</span>
+											</div>
+											<button type="button" class="right-listofnumber__button button button--golden">Забронювати
+							Номер</button>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="listofnumber__item">
+								<div class="listofnumber__container">
+									<div class="listofnumber__content">
+										<div class="listofnumber__left">
+											<!-- Оболонка слайдера -->
+											<div data-fls-slider="" class="listofnumber__slider swiper">
+												<!-- Частина слайдера, що рухається -->
+												<div data-fls-gallery="" class="listofnumber__wrapper swiper-wrapper">
+													<!-- Слайд -->
+													<a href="./assets/img/standartroom/image-1.webp" class="listofnumber__slide swiper-slide">
+														<picture>
+															<source media="(max-width: 600px)" srcset="./assets/img/standartroom/image-1-600.webp" type="image/webp">
+															<source media="(max-width: 1200px)" srcset="./assets/img/standartroom/image-1-1200.webp" type="image/webp">
+															<img class="listofnumber__image" alt="Image" src="./assets/img/standartroom/image-1.webp">
+														</picture>
+													</a>
+													<a href="./assets/img/standartroom/image-2.webp" class="listofnumber__slide swiper-slide">
+														<picture>
+															<source media="(max-width: 600px)" srcset="./assets/img/standartroom/image-2-600.webp" type="image/webp">
+															<img class="listofnumber__image" alt="Image" src="./assets/img/standartroom/image-2.webp">
+														</picture>
+													</a>
+													<a href="./assets/img/standartroom/image-3.webp" class="listofnumber__slide swiper-slide">
+														<picture>
+															<source media="(max-width: 600px)" srcset="./assets/img/standartroom/image-3-600.webp" type="image/webp">
+															<img class="listofnumber__image" alt="Image" src="./assets/img/standartroom/image-3.webp">
+														</picture>
+													</a>
+													<a href="./assets/img/standartroom/image-4.webp" class="listofnumber__slide swiper-slide">
+														<picture>
+															<source media="(max-width: 600px)" srcset="./assets/img/standartroom/image-4-600.webp" type="image/webp">
+															<img class="listofnumber__image" alt="Image" src="./assets/img/standartroom/image-4.webp">
+														</picture>
+													</a>
+												</div>
+											</div>
+											<div data-fls-slider="" class="listofnumber__slider-mini swiper">
+												<!-- Частина слайдера, що рухається -->
+												<div class="listofnumber__wrapper-mini swiper-wrapper">
+													<!-- Слайд -->
+													<div class="listofnumber__slide-mini swiper-slide">
+														<picture>
+															<source media="(max-width: 600px)" srcset="./assets/img/standartroom/image-1-600.webp" type="image/webp">
+															<source media="(max-width: 1200px)" srcset="./assets/img/standartroom/image-1-1200.webp" type="image/webp">
+															<img class="listofnumber__image-mini" alt="Image" src="./assets/img/standartroom/image-1.webp">
+														</picture>
+													</div>
+													<div class="listofnumber__slide-mini swiper-slide">
+														<picture>
+															<source media="(max-width: 600px)" srcset="./assets/img/standartroom/image-2-600.webp" type="image/webp">
+															<img class="listofnumber__image-mini" alt="Image" src="./assets/img/standartroom/image-2.webp">
+														</picture>
+													</div>
+													<div class="listofnumber__slide-mini swiper-slide">
+														<picture>
+															<source media="(max-width: 600px)" srcset="./assets/img/standartroom/image-3-600.webp" type="image/webp">
+															<img class="listofnumber__image-mini" alt="Image" src="./assets/img/standartroom/image-3.webp">
+														</picture>
+													</div>
+													<div class="listofnumber__slide-mini swiper-slide">
+														<picture>
+															<source media="(max-width: 600px)" srcset="./assets/img/standartroom/image-4-600.webp" type="image/webp">
+															<img class="listofnumber__image-mini" alt="Image" src="./assets/img/standartroom/image-4.webp">
+														</picture>
+													</div>
+												</div>
+											</div>
+										</div>
+										<div class="listofnumber__right right-listofnumber">
+											<div class="right-listofnumber__title-block">
+												<h2 class="right-listofnumber__title">Люкс</h2>
+												<div class="right-listofnumber__subtitle">22 м² • Queen Size Bed</div>
+												<div class="right-listofnumber__parahraph">
+													<p class="right-listofnumber__text">
+														Затишний однокімнатний номер площею 22 м². У номері є
+									робочий
+									стіл,
+									ліжко «queen size», LCD телевізор, міні-бар та журнальний столик з кріслом. Також у номері є
+									шафа з додатковими подушками та персональним сейфом. Меблі для номеру спеціально виготовлені
+									на
+									італійських фабриках «Busnelli Adamo» і «Bianchini».
+													</p>
+													<p class="right-listofnumber__text">
+														Ванна кімната оздоблена натуральним мармуром, з підігрівом
+									підлоги
+									та
+									обладнана душовою кабіною, телефоном, феном та якісними косметичними засобами. Також номер
+									обладнаний чайником, кавомашиною та набором для приготування чаю та кави.
+													</p>
+												</div>
+											</div>
+											<ul class="right-listofnumber__list">
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Комфортне ліжко Queen Size
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Кондиціонер
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													LCD TV 55"
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Швидкісний Wi-Fi
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Сейф
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Міні-бар
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Сніданок
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Робоча зона
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Охороняємий паркінг
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Кондиціонер
+												</li>
+											</ul>
+											<div class="right-listofnumber__price">
+												Вартість за добу —
+												<span>3 820 грн одномісне / 4 420 грн
+								двомісне
+								розміщення</span>
+											</div>
+											<button type="button" class="right-listofnumber__button button button--golden">Забронювати
+							Номер</button>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="listofnumber__item">
+								<div class="listofnumber__container">
+									<div class="listofnumber__content">
+										<div class="listofnumber__left">
+											<!-- Оболонка слайдера -->
+											<div data-fls-slider="" class="listofnumber__slider swiper">
+												<!-- Частина слайдера, що рухається -->
+												<div data-fls-gallery="" class="listofnumber__wrapper swiper-wrapper">
+													<!-- Слайд -->
+													<a href="./assets/img/standartroom/image-1.webp" class="listofnumber__slide swiper-slide">
+														<picture>
+															<source media="(max-width: 600px)" srcset="./assets/img/standartroom/image-1-600.webp" type="image/webp">
+															<source media="(max-width: 1200px)" srcset="./assets/img/standartroom/image-1-1200.webp" type="image/webp">
+															<img class="listofnumber__image" alt="Image" src="./assets/img/standartroom/image-1.webp">
+														</picture>
+													</a>
+													<a href="./assets/img/standartroom/image-2.webp" class="listofnumber__slide swiper-slide">
+														<picture>
+															<source media="(max-width: 600px)" srcset="./assets/img/standartroom/image-2-600.webp" type="image/webp">
+															<img class="listofnumber__image" alt="Image" src="./assets/img/standartroom/image-2.webp">
+														</picture>
+													</a>
+													<a href="./assets/img/standartroom/image-3.webp" class="listofnumber__slide swiper-slide">
+														<picture>
+															<source media="(max-width: 600px)" srcset="./assets/img/standartroom/image-3-600.webp" type="image/webp">
+															<img class="listofnumber__image" alt="Image" src="./assets/img/standartroom/image-3.webp">
+														</picture>
+													</a>
+													<a href="./assets/img/standartroom/image-4.webp" class="listofnumber__slide swiper-slide">
+														<picture>
+															<source media="(max-width: 600px)" srcset="./assets/img/standartroom/image-4-600.webp" type="image/webp">
+															<img class="listofnumber__image" alt="Image" src="./assets/img/standartroom/image-4.webp">
+														</picture>
+													</a>
+												</div>
+											</div>
+											<div data-fls-slider="" class="listofnumber__slider-mini swiper">
+												<!-- Частина слайдера, що рухається -->
+												<div class="listofnumber__wrapper-mini swiper-wrapper">
+													<!-- Слайд -->
+													<div class="listofnumber__slide-mini swiper-slide">
+														<picture>
+															<source media="(max-width: 600px)" srcset="./assets/img/standartroom/image-1-600.webp" type="image/webp">
+															<source media="(max-width: 1200px)" srcset="./assets/img/standartroom/image-1-1200.webp" type="image/webp">
+															<img class="listofnumber__image-mini" alt="Image" src="./assets/img/standartroom/image-1.webp">
+														</picture>
+													</div>
+													<div class="listofnumber__slide-mini swiper-slide">
+														<picture>
+															<source media="(max-width: 600px)" srcset="./assets/img/standartroom/image-2-600.webp" type="image/webp">
+															<img class="listofnumber__image-mini" alt="Image" src="./assets/img/standartroom/image-2.webp">
+														</picture>
+													</div>
+													<div class="listofnumber__slide-mini swiper-slide">
+														<picture>
+															<source media="(max-width: 600px)" srcset="./assets/img/standartroom/image-3-600.webp" type="image/webp">
+															<img class="listofnumber__image-mini" alt="Image" src="./assets/img/standartroom/image-3.webp">
+														</picture>
+													</div>
+													<div class="listofnumber__slide-mini swiper-slide">
+														<picture>
+															<source media="(max-width: 600px)" srcset="./assets/img/standartroom/image-4-600.webp" type="image/webp">
+															<img class="listofnumber__image-mini" alt="Image" src="./assets/img/standartroom/image-4.webp">
+														</picture>
+													</div>
+												</div>
+											</div>
+										</div>
+										<div class="listofnumber__right right-listofnumber">
+											<div class="right-listofnumber__title-block">
+												<h2 class="right-listofnumber__title">Президентcький</h2>
+												<div class="right-listofnumber__subtitle">22 м² • Queen Size Bed</div>
+												<div class="right-listofnumber__parahraph">
+													<p class="right-listofnumber__text">
+														Затишний однокімнатний номер площею 22 м². У номері є
+									робочий
+									стіл,
+									ліжко «queen size», LCD телевізор, міні-бар та журнальний столик з кріслом. Також у номері є
+									шафа з додатковими подушками та персональним сейфом. Меблі для номеру спеціально виготовлені
+									на
+									італійських фабриках «Busnelli Adamo» і «Bianchini».
+													</p>
+													<p class="right-listofnumber__text">
+														Ванна кімната оздоблена натуральним мармуром, з підігрівом
+									підлоги
+									та
+									обладнана душовою кабіною, телефоном, феном та якісними косметичними засобами. Також номер
+									обладнаний чайником, кавомашиною та набором для приготування чаю та кави.
+													</p>
+												</div>
+											</div>
+											<ul class="right-listofnumber__list">
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Комфортне ліжко Queen Size
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Кондиціонер
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													LCD TV 55"
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Швидкісний Wi-Fi
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Сейф
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Міні-бар
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Сніданок
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Робоча зона
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Охороняємий паркінг
+												</li>
+												<li class="right-listofnumber__item">
+													<svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" viewbox="0 0 8 8" fill="none">
+														<circle cx="4" cy="4" r="4" fill="#E8C468"></circle>
+													</svg>
+													Кондиціонер
+												</li>
+											</ul>
+											<div class="right-listofnumber__price">
+												Вартість за добу —
+												<span>3 820 грн одномісне / 4 420 грн
+								двомісне
+								розміщення</span>
+											</div>
+											<button type="button" class="right-listofnumber__button button button--golden">Забронювати
+							Номер</button>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</section>
+				</div>
+			</main>
+			<footer data-fls-watcher="navigator" data-fls-footer="" class="footer">
+				<div class="footer__top top-footer">
+					<div class="top-footer__container">
+						<div class="top-footer__content">
+							<div class="top-footer__column">
+								<div data-fls-spollers="none" class="top-footer__spollers">
+									<details class="top-footer__spollers-item">
+										<summary class="top-footer__spollers-title">Контакти</summary>
+										<div class="top-footer__spollers-body">
+											<div class="top-footer__parahraph">
+												<p class="top-footer__text">вул. Мечникова 14/44</p>
+												<p class="top-footer__text">м. Дніпро, 49000</p>
+												<p class="top-footer__text">Україна</p>
+											</div>
+										</div>
+									</details>
+								</div>
+							</div>
+							<div class="top-footer__column">
+								<a href="#" class="top-footer__logo">
+									<picture>
+										<img alt="Logo" src="./assets/img/logo-footer.webp">
+									</picture>
+								</a>
+							</div>
+							<div class="top-footer__column">
+								<div data-fls-spollers="none" class="top-footer__spollers">
+									<details class="top-footer__spollers-item">
+										<summary class="top-footer__spollers-title">Зв'язок</summary>
+										<div class="top-footer__spollers-body">
+											<div class="top-footer__tel-block">
+												<div class="top-footer__tel-title">Телефони:</div>
+												<ul class="top-footer__tel-list">
+													<li class="top-footer__tel-item">
+														<a href="#" class="top-footer__tel-link">+38 056 744 07
+												07</a>
+													</li>
+													<li class="top-footer__tel-item">
+														<a href="#" class="top-footer__tel-link">+38 067 150 44
+												44</a>
+													</li>
+												</ul>
+											</div>
+											<div class="top-footer__tel-blockmob">
+												<ul class="top-footer__tel-list">
+													<li class="top-footer__tel-item">
+														<a href="#" class="top-footer__tel-link">+38 056 744 07
+												07</a>
+													</li>
+													<li class="top-footer__tel-item">
+														<a href="#" class="top-footer__tel-link">+38 067 150 44
+												44</a>
+													</li>
+												</ul>
+											</div>
+											<div class="top-footer__email">
+												Email:
+												<a href="#" class="top-footer__email-link">info@axelhofhotel.com</a>
+											</div>
+											<div class="top-footer__time">Рецепція: 24/7</div>
+										</div>
+									</details>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="footer__center center-footer">
+					<div class="center-footer__container">
+						<div class="center-footer__content">
+							<ul class="center-footer__list-social">
+								<li class="center-footer__item-social">
+									<a href="#" class="center-footer__link-social">
+										<picture>
+											<img class="center-footer__image-default" alt="Image" src="./assets/img/social/insta.webp">
+										</picture>
+										<picture>
+											<img class="center-footer__image-hover" alt="Image" src="./assets/img/social/insta-hover.webp">
+										</picture>
+									</a>
+								</li>
+								<li class="center-footer__item-social">
+									<a href="#" class="center-footer__link-social">
+										<picture>
+											<img class="center-footer__image-default" alt="Image" src="./assets/img/social/facebook.webp">
+										</picture>
+										<picture>
+											<img class="center-footer__image-hover" alt="Image" src="./assets/img/social/facebook-hover.webp">
+										</picture>
+									</a>
+								</li>
+								<li class="center-footer__item-social">
+									<a href="#" class="center-footer__link-social">
+										<picture>
+											<img class="center-footer__image-default" alt="Image" src="./assets/img/social/tg.webp">
+										</picture>
+										<picture>
+											<img class="center-footer__image-hover" alt="Image" src="./assets/img/social/tg-hover.webp">
+										</picture>
+									</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+				</div>
+				<div class="footer__bottom bottom-footer">
+					<div class="bottom-footer__container">
+						<div class="bottom-footer__content">
+							<div class="bottom-footer__copy">© 2025 Axelhof Boutique Hotel. Всі права захищено.</div>
+							<button class="bottom-footer__button button button--golden">Забронювати</button>
+						</div>
+					</div>
+				</div>
+			</footer>
+		</div>
+	</body>
+</html>
